@@ -1,0 +1,573 @@
+15.8148 	INFO 	Loaded monitor calibration from ['2025_08_12 09:43']
+15.9513 	WARNING 	User requested fullscreen with size [1536  864], but screen is actually [1920, 1080]. Using actual size
+16.4797 	INFO 	Using renderer 'Intel(R) UHD Graphics' for graphics
+16.4797 	INFO 	OpenGL version supported by driver is 4..
+16.7177 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000229DEDAAF80>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000229DEDAAF20>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000229DEE92950>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+16.7177 	EXP 	window1: backgroundImage = ''
+16.7178 	EXP 	window1: backgroundFit = 'none'
+17.0852 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+17.0852 	EXP 	window1: recordFrameIntervals = False
+17.2203 	EXP 	window1: recordFrameIntervals = True
+17.4039 	EXP 	Screen (0) actual frame rate measured at 59.98Hz
+17.4039 	EXP 	window1: recordFrameIntervals = False
+17.4991 	INFO 	keyboard.Keyboard is using ptb backend.
+17.4993 	INFO 	keyboard.Keyboard is using ptb backend.
+17.4993 	EXP 	stroop task lab in psychology: status = STARTED
+17.5932 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='welcome', units='height', win=Window(...), wrapWidth=1)
+17.5971 	EXP 	Created fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([10., 10.]), units='pix', vertices=ndarray(...), win=Window(...), windingRule=None)
+17.5977 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+17.6046 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.05), italic=False, languageStyle='LTR', name='text_3', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='thank you', units='height', win=Window(...), wrapWidth=1)
+0.0044 	EXP 	text_2: autoDraw = True
+1.0331 	EXP 	Imported C:/Users/aanya/Downloads/conditions.xlsx as conditions, 4 conditions, 4 params
+1.0341 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+1.0437 	EXP 	text_2: autoDraw = False
+1.0437 	EXP 	text_2: autoDraw = False
+1.0437 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+1.0437 	EXP 	text: height = np.float64(0.05)
+1.0437 	EXP 	text: height = np.float64(0.05)
+1.0437 	EXP 	text: height = np.float64(0.05)
+1.0437 	EXP 	text: text = 'RED'
+1.0437 	EXP 	fixation: autoDraw = True
+1.5154 	INFO 	Keyboard events cleared
+1.5148 	EXP 	fixation: autoDraw = False
+1.5148 	EXP 	text: autoDraw = True
+3.6854 	EXP 	Device response: <KeyPress from None: t=3.6393924999283627, value=r, duration=None>
+3.6857 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+3.6870 	DATA 	Keypress: r
+3.6886 	EXP 	fixation: autoDraw = False
+3.6886 	EXP 	text: autoDraw = False
+3.6886 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+3.6886 	EXP 	text: text = 'RED'
+3.6886 	EXP 	fixation: autoDraw = True
+3.8292 	EXP 	Device response: <KeyPress from None: t=3.6393924999283627, value=r, duration=0.17244059999939054>
+4.1949 	INFO 	Keyboard events cleared
+4.1948 	EXP 	fixation: autoDraw = False
+4.1948 	EXP 	text: autoDraw = True
+4.7781 	EXP 	Device response: <KeyPress from None: t=4.765552500030026, value=b, duration=None>
+4.7785 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+4.7874 	DATA 	Keypress: b
+4.7943 	EXP 	fixation: autoDraw = False
+4.7943 	EXP 	text: autoDraw = False
+4.7943 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+4.7943 	EXP 	text: height = np.float64(0.05)
+4.7943 	EXP 	text: height = np.float64(0.05)
+4.7943 	EXP 	text: height = np.float64(0.05)
+4.7943 	EXP 	text: text = 'BLUE'
+4.7943 	EXP 	fixation: autoDraw = True
+4.9113 	EXP 	Device response: <KeyPress from None: t=4.765552500030026, value=b, duration=0.13133639993611723>
+5.2940 	INFO 	Keyboard events cleared
+5.2939 	EXP 	fixation: autoDraw = False
+5.2939 	EXP 	text: autoDraw = True
+5.6442 	EXP 	Device response: <KeyPress from None: t=5.631709299981594, value=r, duration=None>
+5.6445 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+5.6461 	DATA 	Keypress: r
+5.6602 	EXP 	fixation: autoDraw = False
+5.6602 	EXP 	text: autoDraw = False
+5.6602 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+5.6602 	EXP 	text: text = 'BLUE'
+5.6602 	EXP 	fixation: autoDraw = True
+5.7607 	EXP 	Device response: <KeyPress from None: t=5.631709299981594, value=r, duration=0.12123279995284975>
+6.1599 	INFO 	Keyboard events cleared
+6.1597 	EXP 	fixation: autoDraw = False
+6.1597 	EXP 	text: autoDraw = True
+6.4766 	EXP 	Device response: <KeyPress from None: t=6.464922299957834, value=b, duration=None>
+6.4769 	EXP 	New trial (rep=1, index=0): <Trial 4 (0 in rep 1) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 4, 'thisTrialN': 0, 'thisRepN': 1}>
+6.4809 	DATA 	Keypress: b
+6.4928 	EXP 	fixation: autoDraw = False
+6.4928 	EXP 	text: autoDraw = False
+6.4928 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+6.4928 	EXP 	text: height = np.float64(0.05)
+6.4928 	EXP 	text: height = np.float64(0.05)
+6.4928 	EXP 	text: height = np.float64(0.05)
+6.4928 	EXP 	text: text = 'RED'
+6.4928 	EXP 	fixation: autoDraw = True
+6.6267 	EXP 	Device response: <KeyPress from None: t=6.464922299957834, value=b, duration=0.14939380006399006>
+6.9757 	INFO 	Keyboard events cleared
+6.9756 	EXP 	fixation: autoDraw = False
+6.9756 	EXP 	text: autoDraw = True
+7.2754 	EXP 	Device response: <KeyPress from None: t=7.274385400000028, value=r, duration=None>
+7.2757 	EXP 	New trial (rep=1, index=1): <Trial 5 (1 in rep 1) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 5, 'thisTrialN': 1, 'thisRepN': 1}>
+7.2771 	DATA 	Keypress: r
+7.2918 	EXP 	fixation: autoDraw = False
+7.2918 	EXP 	text: autoDraw = False
+7.2918 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+7.2918 	EXP 	text: text = 'RED'
+7.2918 	EXP 	fixation: autoDraw = True
+7.3928 	EXP 	Device response: <KeyPress from None: t=7.274385400000028, value=r, duration=0.11783999996259809>
+7.7752 	INFO 	Keyboard events cleared
+7.7749 	EXP 	fixation: autoDraw = False
+7.7749 	EXP 	text: autoDraw = True
+8.0610 	DATA 	Keypress: b
+8.0755 	EXP 	Device response: <KeyPress from None: t=8.06028159998823, value=b, duration=None>
+8.0759 	EXP 	New trial (rep=1, index=2): <Trial 6 (2 in rep 1) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 6, 'thisTrialN': 2, 'thisRepN': 1}>
+8.0914 	EXP 	fixation: autoDraw = False
+8.0914 	EXP 	text: autoDraw = False
+8.0914 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+8.0914 	EXP 	text: height = np.float64(0.05)
+8.0914 	EXP 	text: height = np.float64(0.05)
+8.0914 	EXP 	text: height = np.float64(0.05)
+8.0914 	EXP 	text: text = 'BLUE'
+8.0914 	EXP 	fixation: autoDraw = True
+8.3085 	EXP 	Device response: <KeyPress from None: t=8.06028159998823, value=b, duration=0.23594030004460365>
+8.5908 	INFO 	Keyboard events cleared
+8.5907 	EXP 	fixation: autoDraw = False
+8.5907 	EXP 	text: autoDraw = True
+8.9077 	EXP 	Device response: <KeyPress from None: t=8.900558699970134, value=r, duration=None>
+8.9081 	EXP 	New trial (rep=1, index=3): <Trial 7 (3 in rep 1) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 7, 'thisTrialN': 3, 'thisRepN': 1}>
+8.9097 	DATA 	Keypress: r
+8.9238 	EXP 	fixation: autoDraw = False
+8.9238 	EXP 	text: autoDraw = False
+8.9238 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+8.9238 	EXP 	text: text = 'BLUE'
+8.9238 	EXP 	fixation: autoDraw = True
+9.0575 	EXP 	Device response: <KeyPress from None: t=8.900558699970134, value=r, duration=0.14095270005054772>
+9.4233 	INFO 	Keyboard events cleared
+9.4232 	EXP 	fixation: autoDraw = False
+9.4232 	EXP 	text: autoDraw = True
+9.7072 	EXP 	Device response: <KeyPress from None: t=9.701686599990353, value=b, duration=None>
+9.7076 	EXP 	New trial (rep=2, index=0): <Trial 8 (0 in rep 2) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 8, 'thisTrialN': 0, 'thisRepN': 2}>
+9.7124 	DATA 	Keypress: b
+9.7229 	EXP 	fixation: autoDraw = False
+9.7229 	EXP 	text: autoDraw = False
+9.7229 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+9.7229 	EXP 	text: height = np.float64(0.05)
+9.7229 	EXP 	text: height = np.float64(0.05)
+9.7229 	EXP 	text: height = np.float64(0.05)
+9.7229 	EXP 	text: text = 'RED'
+9.7229 	EXP 	fixation: autoDraw = True
+9.9072 	EXP 	Device response: <KeyPress from None: t=9.701686599990353, value=b, duration=0.19045120000373572>
+10.2232 	INFO 	Keyboard events cleared
+10.2231 	EXP 	fixation: autoDraw = False
+10.2231 	EXP 	text: autoDraw = True
+10.5225 	EXP 	Device response: <KeyPress from None: t=10.519617300014943, value=r, duration=None>
+10.5228 	EXP 	New trial (rep=2, index=1): <Trial 9 (1 in rep 2) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 9, 'thisTrialN': 1, 'thisRepN': 2}>
+10.5243 	DATA 	Keypress: r
+10.5391 	EXP 	fixation: autoDraw = False
+10.5391 	EXP 	text: autoDraw = False
+10.5391 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+10.5391 	EXP 	text: text = 'RED'
+10.5391 	EXP 	fixation: autoDraw = True
+10.6727 	EXP 	Device response: <KeyPress from None: t=10.519617300014943, value=r, duration=0.1436446999432519>
+11.0218 	INFO 	Keyboard events cleared
+11.0216 	EXP 	fixation: autoDraw = False
+11.0216 	EXP 	text: autoDraw = True
+11.3220 	EXP 	Device response: <KeyPress from None: t=11.321364999981597, value=b, duration=None>
+11.3222 	EXP 	New trial (rep=2, index=2): <Trial 10 (2 in rep 2) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 10, 'thisTrialN': 2, 'thisRepN': 2}>
+11.3264 	DATA 	Keypress: b
+11.3382 	EXP 	fixation: autoDraw = False
+11.3382 	EXP 	text: autoDraw = False
+11.3382 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+11.3382 	EXP 	text: height = np.float64(0.05)
+11.3382 	EXP 	text: height = np.float64(0.05)
+11.3382 	EXP 	text: height = np.float64(0.05)
+11.3382 	EXP 	text: text = 'BLUE'
+11.3382 	EXP 	fixation: autoDraw = True
+11.5053 	EXP 	Device response: <KeyPress from None: t=11.321364999981597, value=b, duration=0.18118610000237823>
+11.8379 	INFO 	Keyboard events cleared
+11.8378 	EXP 	fixation: autoDraw = False
+11.8378 	EXP 	text: autoDraw = True
+12.1218 	EXP 	Device response: <KeyPress from None: t=12.116159099969082, value=r, duration=None>
+12.1221 	EXP 	New trial (rep=2, index=3): <Trial 11 (3 in rep 2) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 11, 'thisTrialN': 3, 'thisRepN': 2}>
+12.1245 	DATA 	Keypress: r
+12.1375 	EXP 	fixation: autoDraw = False
+12.1375 	EXP 	text: autoDraw = False
+12.1375 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+12.1375 	EXP 	text: text = 'BLUE'
+12.1375 	EXP 	fixation: autoDraw = True
+12.2711 	EXP 	Device response: <KeyPress from None: t=12.116159099969082, value=r, duration=0.1437227000715211>
+12.6377 	INFO 	Keyboard events cleared
+12.6376 	EXP 	fixation: autoDraw = False
+12.6376 	EXP 	text: autoDraw = True
+12.9205 	EXP 	Device response: <KeyPress from None: t=12.90835259994492, value=b, duration=None>
+12.9209 	EXP 	New trial (rep=3, index=0): <Trial 12 (0 in rep 3) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 12, 'thisTrialN': 0, 'thisRepN': 3}>
+12.9250 	DATA 	Keypress: b
+12.9367 	EXP 	fixation: autoDraw = False
+12.9367 	EXP 	text: autoDraw = False
+12.9367 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+12.9367 	EXP 	text: height = np.float64(0.05)
+12.9367 	EXP 	text: height = np.float64(0.05)
+12.9367 	EXP 	text: height = np.float64(0.05)
+12.9367 	EXP 	text: text = 'RED'
+12.9367 	EXP 	fixation: autoDraw = True
+13.0871 	EXP 	Device response: <KeyPress from None: t=12.90835259994492, value=b, duration=0.16919980000238866>
+13.4364 	INFO 	Keyboard events cleared
+13.4363 	EXP 	fixation: autoDraw = False
+13.4363 	EXP 	text: autoDraw = True
+13.7531 	EXP 	Device response: <KeyPress from None: t=13.74398889997974, value=r, duration=None>
+13.7535 	EXP 	New trial (rep=3, index=1): <Trial 13 (1 in rep 3) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 13, 'thisTrialN': 1, 'thisRepN': 3}>
+13.7552 	DATA 	Keypress: r
+13.7694 	EXP 	fixation: autoDraw = False
+13.7694 	EXP 	text: autoDraw = False
+13.7694 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+13.7694 	EXP 	text: text = 'RED'
+13.7694 	EXP 	fixation: autoDraw = True
+13.8865 	EXP 	Device response: <KeyPress from None: t=13.74398889997974, value=r, duration=0.13314639998134226>
+14.2689 	INFO 	Keyboard events cleared
+14.2688 	EXP 	fixation: autoDraw = False
+14.2688 	EXP 	text: autoDraw = True
+14.5526 	EXP 	Device response: <KeyPress from None: t=14.544573999941349, value=b, duration=None>
+14.5530 	EXP 	New trial (rep=3, index=2): <Trial 14 (2 in rep 3) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 14, 'thisTrialN': 2, 'thisRepN': 3}>
+14.5585 	DATA 	Keypress: b
+14.5686 	EXP 	fixation: autoDraw = False
+14.5686 	EXP 	text: autoDraw = False
+14.5686 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+14.5686 	EXP 	text: height = np.float64(0.05)
+14.5686 	EXP 	text: height = np.float64(0.05)
+14.5686 	EXP 	text: height = np.float64(0.05)
+14.5686 	EXP 	text: text = 'BLUE'
+14.5686 	EXP 	fixation: autoDraw = True
+14.7191 	EXP 	Device response: <KeyPress from None: t=14.544573999941349, value=b, duration=0.16065730003174394>
+15.0679 	INFO 	Keyboard events cleared
+15.0678 	EXP 	fixation: autoDraw = False
+15.0678 	EXP 	text: autoDraw = True
+15.3517 	EXP 	Device response: <KeyPress from None: t=15.351207399973646, value=r, duration=None>
+15.3520 	EXP 	New trial (rep=3, index=3): <Trial 15 (3 in rep 3) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 15, 'thisTrialN': 3, 'thisRepN': 3}>
+15.3535 	DATA 	Keypress: r
+15.3678 	EXP 	fixation: autoDraw = False
+15.3678 	EXP 	text: autoDraw = False
+15.3678 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+15.3678 	EXP 	text: text = 'BLUE'
+15.3678 	EXP 	fixation: autoDraw = True
+15.4849 	EXP 	Device response: <KeyPress from None: t=15.351207399973646, value=r, duration=0.12244649999774992>
+15.8673 	INFO 	Keyboard events cleared
+15.8671 	EXP 	fixation: autoDraw = False
+15.8671 	EXP 	text: autoDraw = True
+16.1511 	EXP 	Device response: <KeyPress from None: t=16.13717939995695, value=b, duration=None>
+16.1515 	EXP 	New trial (rep=4, index=0): <Trial 16 (0 in rep 4) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 16, 'thisTrialN': 0, 'thisRepN': 4}>
+16.1562 	DATA 	Keypress: b
+16.1672 	EXP 	fixation: autoDraw = False
+16.1672 	EXP 	text: autoDraw = False
+16.1672 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+16.1672 	EXP 	text: height = np.float64(0.05)
+16.1672 	EXP 	text: height = np.float64(0.05)
+16.1672 	EXP 	text: height = np.float64(0.05)
+16.1672 	EXP 	text: text = 'RED'
+16.1672 	EXP 	fixation: autoDraw = True
+16.3340 	EXP 	Device response: <KeyPress from None: t=16.13717939995695, value=b, duration=0.18651260004844517>
+16.6667 	INFO 	Keyboard events cleared
+16.6666 	EXP 	fixation: autoDraw = False
+16.6666 	EXP 	text: autoDraw = True
+17.0000 	EXP 	Device response: <KeyPress from None: t=16.995835099951364, value=r, duration=None>
+17.0003 	EXP 	New trial (rep=4, index=1): <Trial 17 (1 in rep 4) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 17, 'thisTrialN': 1, 'thisRepN': 4}>
+17.0019 	DATA 	Keypress: r
+17.0160 	EXP 	fixation: autoDraw = False
+17.0160 	EXP 	text: autoDraw = False
+17.0160 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+17.0160 	EXP 	text: text = 'RED'
+17.0160 	EXP 	fixation: autoDraw = True
+17.1333 	EXP 	Device response: <KeyPress from None: t=16.995835099951364, value=r, duration=0.1302570999832824>
+17.5159 	INFO 	Keyboard events cleared
+17.5158 	EXP 	fixation: autoDraw = False
+17.5158 	EXP 	text: autoDraw = True
+17.7996 	EXP 	Device response: <KeyPress from None: t=17.791782699991018, value=b, duration=None>
+17.8000 	EXP 	New trial (rep=4, index=2): <Trial 18 (2 in rep 4) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 18, 'thisTrialN': 2, 'thisRepN': 4}>
+17.8043 	DATA 	Keypress: b
+17.8154 	EXP 	fixation: autoDraw = False
+17.8154 	EXP 	text: autoDraw = False
+17.8154 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+17.8154 	EXP 	text: height = np.float64(0.05)
+17.8154 	EXP 	text: height = np.float64(0.05)
+17.8154 	EXP 	text: height = np.float64(0.05)
+17.8154 	EXP 	text: text = 'BLUE'
+17.8154 	EXP 	fixation: autoDraw = True
+17.9996 	EXP 	Device response: <KeyPress from None: t=17.791782699991018, value=b, duration=0.1956769999815151>
+18.3151 	INFO 	Keyboard events cleared
+18.3150 	EXP 	fixation: autoDraw = False
+18.3150 	EXP 	text: autoDraw = True
+18.5988 	EXP 	Device response: <KeyPress from None: t=18.58700990001671, value=r, duration=None>
+18.5992 	EXP 	New trial (rep=4, index=3): <Trial 19 (3 in rep 4) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 19, 'thisTrialN': 3, 'thisRepN': 4}>
+18.6009 	DATA 	Keypress: r
+18.6145 	EXP 	fixation: autoDraw = False
+18.6145 	EXP 	text: autoDraw = False
+18.6145 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+18.6145 	EXP 	text: text = 'BLUE'
+18.6145 	EXP 	fixation: autoDraw = True
+18.7485 	EXP 	Device response: <KeyPress from None: t=18.58700990001671, value=r, duration=0.16101629997137934>
+19.1143 	INFO 	Keyboard events cleared
+19.1141 	EXP 	fixation: autoDraw = False
+19.1141 	EXP 	text: autoDraw = True
+19.3983 	EXP 	Device response: <KeyPress from None: t=19.384071999927983, value=b, duration=None>
+19.3987 	EXP 	New trial (rep=5, index=0): <Trial 20 (0 in rep 5) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 20, 'thisTrialN': 0, 'thisRepN': 5}>
+19.4034 	DATA 	Keypress: b
+19.4137 	EXP 	fixation: autoDraw = False
+19.4137 	EXP 	text: autoDraw = False
+19.4137 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+19.4137 	EXP 	text: height = np.float64(0.05)
+19.4137 	EXP 	text: height = np.float64(0.05)
+19.4137 	EXP 	text: height = np.float64(0.05)
+19.4137 	EXP 	text: text = 'RED'
+19.4137 	EXP 	fixation: autoDraw = True
+19.5977 	EXP 	Device response: <KeyPress from None: t=19.384071999927983, value=b, duration=0.2062666000565514>
+19.9137 	INFO 	Keyboard events cleared
+19.9136 	EXP 	fixation: autoDraw = False
+19.9136 	EXP 	text: autoDraw = True
+20.8801 	EXP 	Device response: <KeyPress from None: t=20.874519699951634, value=r, duration=None>
+20.8805 	EXP 	New trial (rep=5, index=1): <Trial 21 (1 in rep 5) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 21, 'thisTrialN': 1, 'thisRepN': 5}>
+20.8825 	DATA 	Keypress: r
+20.8961 	EXP 	fixation: autoDraw = False
+20.8961 	EXP 	text: autoDraw = False
+20.8961 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+20.8961 	EXP 	text: text = 'RED'
+20.8961 	EXP 	fixation: autoDraw = True
+20.9961 	EXP 	Device response: <KeyPress from None: t=20.874519699951634, value=r, duration=0.10516859998460859>
+21.1296 	EXP 	Device response: <KeyPress from None: t=21.128633499960415, value=lctrl, duration=None>
+21.1305 	DATA 	Keypress: lctrl
+21.3956 	INFO 	Keyboard events cleared
+21.3955 	EXP 	fixation: autoDraw = False
+21.3955 	EXP 	text: autoDraw = True
+21.4125 	EXP 	Device response: <KeyPress from None: t=21.128633499960415, value=lctrl, duration=0.2749813999980688>
+21.9456 	EXP 	Device response: <KeyPress from None: t=21.94089880003594, value=b, duration=None>
+21.9461 	EXP 	New trial (rep=5, index=2): <Trial 22 (2 in rep 5) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 22, 'thisTrialN': 2, 'thisRepN': 5}>
+21.9505 	DATA 	Keypress: b
+21.9614 	EXP 	fixation: autoDraw = False
+21.9614 	EXP 	text: autoDraw = False
+21.9614 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+21.9614 	EXP 	text: height = np.float64(0.05)
+21.9614 	EXP 	text: height = np.float64(0.05)
+21.9614 	EXP 	text: height = np.float64(0.05)
+21.9614 	EXP 	text: text = 'BLUE'
+21.9614 	EXP 	fixation: autoDraw = True
+22.0788 	EXP 	Device response: <KeyPress from None: t=21.94089880003594, value=b, duration=0.12724810000509024>
+22.4613 	INFO 	Keyboard events cleared
+22.4612 	EXP 	fixation: autoDraw = False
+22.4612 	EXP 	text: autoDraw = True
+23.1443 	EXP 	Device response: <KeyPress from None: t=23.13361190003343, value=r, duration=None>
+23.1447 	EXP 	New trial (rep=5, index=3): <Trial 23 (3 in rep 5) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 23, 'thisTrialN': 3, 'thisRepN': 5}>
+23.1465 	DATA 	Keypress: r
+23.1604 	EXP 	fixation: autoDraw = False
+23.1604 	EXP 	text: autoDraw = False
+23.1604 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+23.1604 	EXP 	text: text = 'BLUE'
+23.1604 	EXP 	fixation: autoDraw = True
+23.3276 	EXP 	Device response: <KeyPress from None: t=23.13361190003343, value=r, duration=0.183328399900347>
+23.6604 	INFO 	Keyboard events cleared
+23.6603 	EXP 	fixation: autoDraw = False
+23.6603 	EXP 	text: autoDraw = True
+23.9936 	EXP 	Device response: <KeyPress from None: t=23.979606400011107, value=b, duration=None>
+23.9940 	EXP 	New trial (rep=6, index=0): <Trial 24 (0 in rep 6) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 24, 'thisTrialN': 0, 'thisRepN': 6}>
+23.9978 	DATA 	Keypress: b
+24.0097 	EXP 	fixation: autoDraw = False
+24.0097 	EXP 	text: autoDraw = False
+24.0097 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+24.0097 	EXP 	text: height = np.float64(0.05)
+24.0097 	EXP 	text: height = np.float64(0.05)
+24.0097 	EXP 	text: height = np.float64(0.05)
+24.0097 	EXP 	text: text = 'RED'
+24.0097 	EXP 	fixation: autoDraw = True
+24.1268 	EXP 	Device response: <KeyPress from None: t=23.979606400011107, value=b, duration=0.13542099995538592>
+24.5092 	INFO 	Keyboard events cleared
+24.5091 	EXP 	fixation: autoDraw = False
+24.5091 	EXP 	text: autoDraw = True
+24.7762 	EXP 	Device response: <KeyPress from None: t=24.76846429996658, value=r, duration=None>
+24.7766 	EXP 	New trial (rep=6, index=1): <Trial 25 (1 in rep 6) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 25, 'thisTrialN': 1, 'thisRepN': 6}>
+24.7785 	DATA 	Keypress: r
+24.7924 	EXP 	fixation: autoDraw = False
+24.7924 	EXP 	text: autoDraw = False
+24.7924 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+24.7924 	EXP 	text: text = 'RED'
+24.7924 	EXP 	fixation: autoDraw = True
+24.9265 	EXP 	Device response: <KeyPress from None: t=24.76846429996658, value=r, duration=0.1403635999886319>
+25.2920 	INFO 	Keyboard events cleared
+25.2919 	EXP 	fixation: autoDraw = False
+25.2919 	EXP 	text: autoDraw = True
+25.5587 	EXP 	Device response: <KeyPress from None: t=25.54717629996594, value=b, duration=None>
+25.5590 	EXP 	New trial (rep=6, index=2): <Trial 26 (2 in rep 6) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 26, 'thisTrialN': 2, 'thisRepN': 6}>
+25.5630 	DATA 	Keypress: b
+25.5750 	EXP 	fixation: autoDraw = False
+25.5750 	EXP 	text: autoDraw = False
+25.5750 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+25.5750 	EXP 	text: height = np.float64(0.05)
+25.5750 	EXP 	text: height = np.float64(0.05)
+25.5750 	EXP 	text: height = np.float64(0.05)
+25.5750 	EXP 	text: text = 'BLUE'
+25.5750 	EXP 	fixation: autoDraw = True
+25.7089 	EXP 	Device response: <KeyPress from None: t=25.54717629996594, value=b, duration=0.1511915000155568>
+26.0581 	INFO 	Keyboard events cleared
+26.0579 	EXP 	fixation: autoDraw = False
+26.0579 	EXP 	text: autoDraw = True
+26.3259 	EXP 	Device response: <KeyPress from None: t=26.313544400036335, value=r, duration=None>
+26.3264 	EXP 	New trial (rep=6, index=3): <Trial 27 (3 in rep 6) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 27, 'thisTrialN': 3, 'thisRepN': 6}>
+26.3282 	DATA 	Keypress: r
+26.3413 	EXP 	fixation: autoDraw = False
+26.3413 	EXP 	text: autoDraw = False
+26.3413 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+26.3413 	EXP 	text: text = 'BLUE'
+26.3413 	EXP 	fixation: autoDraw = True
+26.4746 	EXP 	Device response: <KeyPress from None: t=26.313544400036335, value=r, duration=0.1465738998958841>
+26.8405 	INFO 	Keyboard events cleared
+26.8403 	EXP 	fixation: autoDraw = False
+26.8403 	EXP 	text: autoDraw = True
+27.1793 	DATA 	Keypress: b
+27.1906 	EXP 	Device response: <KeyPress from None: t=27.178745799930766, value=b, duration=None>
+27.1910 	EXP 	New trial (rep=7, index=0): <Trial 28 (0 in rep 7) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 28, 'thisTrialN': 0, 'thisRepN': 7}>
+27.2068 	EXP 	fixation: autoDraw = False
+27.2068 	EXP 	text: autoDraw = False
+27.2068 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+27.2068 	EXP 	text: height = np.float64(0.05)
+27.2068 	EXP 	text: height = np.float64(0.05)
+27.2068 	EXP 	text: height = np.float64(0.05)
+27.2068 	EXP 	text: text = 'RED'
+27.2068 	EXP 	fixation: autoDraw = True
+27.3904 	EXP 	Device response: <KeyPress from None: t=27.178745799930766, value=b, duration=0.2065256000496447>
+27.7066 	INFO 	Keyboard events cleared
+27.7065 	EXP 	fixation: autoDraw = False
+27.7065 	EXP 	text: autoDraw = True
+28.6392 	EXP 	Device response: <KeyPress from None: t=28.629539699992165, value=r, duration=None>
+28.6396 	EXP 	New trial (rep=7, index=1): <Trial 29 (1 in rep 7) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 29, 'thisTrialN': 1, 'thisRepN': 7}>
+28.6415 	DATA 	Keypress: r
+28.6558 	EXP 	fixation: autoDraw = False
+28.6558 	EXP 	text: autoDraw = False
+28.6558 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+28.6558 	EXP 	text: text = 'RED'
+28.6558 	EXP 	fixation: autoDraw = True
+28.8555 	EXP 	Device response: <KeyPress from None: t=28.629539699992165, value=r, duration=0.22332180000375956>
+29.1555 	INFO 	Keyboard events cleared
+29.1553 	EXP 	fixation: autoDraw = False
+29.1553 	EXP 	text: autoDraw = True
+30.6208 	EXP 	Device response: <KeyPress from None: t=30.61696719995234, value=b, duration=None>
+30.6211 	EXP 	New trial (rep=7, index=2): <Trial 30 (2 in rep 7) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 30, 'thisTrialN': 2, 'thisRepN': 7}>
+30.6257 	DATA 	Keypress: b
+30.6372 	EXP 	fixation: autoDraw = False
+30.6372 	EXP 	text: autoDraw = False
+30.6372 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+30.6372 	EXP 	text: height = np.float64(0.05)
+30.6372 	EXP 	text: height = np.float64(0.05)
+30.6372 	EXP 	text: height = np.float64(0.05)
+30.6372 	EXP 	text: text = 'BLUE'
+30.6372 	EXP 	fixation: autoDraw = True
+30.8037 	EXP 	Device response: <KeyPress from None: t=30.61696719995234, value=b, duration=0.18150020006578416>
+31.1369 	INFO 	Keyboard events cleared
+31.1367 	EXP 	fixation: autoDraw = False
+31.1367 	EXP 	text: autoDraw = True
+31.4533 	EXP 	Device response: <KeyPress from None: t=31.439323500031605, value=r, duration=None>
+31.4536 	EXP 	New trial (rep=7, index=3): <Trial 31 (3 in rep 7) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 31, 'thisTrialN': 3, 'thisRepN': 7}>
+31.4557 	DATA 	Keypress: r
+31.4695 	EXP 	fixation: autoDraw = False
+31.4695 	EXP 	text: autoDraw = False
+31.4695 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+31.4695 	EXP 	text: text = 'BLUE'
+31.4695 	EXP 	fixation: autoDraw = True
+31.5863 	EXP 	Device response: <KeyPress from None: t=31.439323500031605, value=r, duration=0.1440300999674946>
+31.9691 	INFO 	Keyboard events cleared
+31.9690 	EXP 	fixation: autoDraw = False
+31.9690 	EXP 	text: autoDraw = True
+32.4024 	EXP 	Device response: <KeyPress from None: t=32.39108870003838, value=b, duration=None>
+32.4027 	EXP 	New trial (rep=8, index=0): <Trial 32 (0 in rep 8) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 32, 'thisTrialN': 0, 'thisRepN': 8}>
+32.4075 	DATA 	Keypress: b
+32.4184 	EXP 	fixation: autoDraw = False
+32.4184 	EXP 	text: autoDraw = False
+32.4184 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+32.4184 	EXP 	text: height = np.float64(0.05)
+32.4184 	EXP 	text: height = np.float64(0.05)
+32.4184 	EXP 	text: height = np.float64(0.05)
+32.4184 	EXP 	text: text = 'RED'
+32.4184 	EXP 	fixation: autoDraw = True
+32.5026 	EXP 	Device response: <KeyPress from None: t=32.39108870003838, value=b, duration=0.09844599990174174>
+32.9020 	INFO 	Keyboard events cleared
+32.9018 	EXP 	fixation: autoDraw = False
+32.9018 	EXP 	text: autoDraw = True
+33.3017 	EXP 	Device response: <KeyPress from None: t=33.295249399961904, value=r, duration=None>
+33.3021 	EXP 	New trial (rep=8, index=1): <Trial 33 (1 in rep 8) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 33, 'thisTrialN': 1, 'thisRepN': 8}>
+33.3040 	DATA 	Keypress: r
+33.3181 	EXP 	fixation: autoDraw = False
+33.3181 	EXP 	text: autoDraw = False
+33.3181 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+33.3181 	EXP 	text: text = 'RED'
+33.3181 	EXP 	fixation: autoDraw = True
+33.4345 	EXP 	Device response: <KeyPress from None: t=33.295249399961904, value=r, duration=0.13208999997004867>
+33.8173 	INFO 	Keyboard events cleared
+33.8172 	EXP 	fixation: autoDraw = False
+33.8172 	EXP 	text: autoDraw = True
+34.1180 	EXP 	Device response: <KeyPress from None: t=34.10493080003653, value=b, duration=None>
+34.1184 	EXP 	New trial (rep=8, index=2): <Trial 34 (2 in rep 8) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 34, 'thisTrialN': 2, 'thisRepN': 8}>
+34.1228 	DATA 	Keypress: b
+34.1335 	EXP 	fixation: autoDraw = False
+34.1335 	EXP 	text: autoDraw = False
+34.1335 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+34.1335 	EXP 	text: height = np.float64(0.05)
+34.1335 	EXP 	text: height = np.float64(0.05)
+34.1335 	EXP 	text: height = np.float64(0.05)
+34.1335 	EXP 	text: text = 'BLUE'
+34.1335 	EXP 	fixation: autoDraw = True
+34.2339 	EXP 	Device response: <KeyPress from None: t=34.10493080003653, value=b, duration=0.12656000000424683>
+34.6334 	INFO 	Keyboard events cleared
+34.6332 	EXP 	fixation: autoDraw = False
+34.6332 	EXP 	text: autoDraw = True
+34.9835 	EXP 	Device response: <KeyPress from None: t=34.96860679995734, value=r, duration=None>
+34.9839 	EXP 	New trial (rep=8, index=3): <Trial 35 (3 in rep 8) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 35, 'thisTrialN': 3, 'thisRepN': 8}>
+34.9857 	DATA 	Keypress: r
+34.9994 	EXP 	fixation: autoDraw = False
+34.9994 	EXP 	text: autoDraw = False
+34.9994 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+34.9994 	EXP 	text: text = 'BLUE'
+34.9994 	EXP 	fixation: autoDraw = True
+35.1666 	EXP 	Device response: <KeyPress from None: t=34.96860679995734, value=r, duration=0.19140110001899302>
+35.4991 	INFO 	Keyboard events cleared
+35.4989 	EXP 	fixation: autoDraw = False
+35.4989 	EXP 	text: autoDraw = True
+35.9157 	EXP 	Device response: <KeyPress from None: t=35.90894069999922, value=b, duration=None>
+35.9160 	EXP 	New trial (rep=9, index=0): <Trial 36 (0 in rep 9) data={'word': 'RED', 'colour': 'red', 'stimulus_condition': 'C', 'correct_response': 'r', 'thisN': 36, 'thisTrialN': 0, 'thisRepN': 9}>
+35.9204 	DATA 	Keypress: b
+35.9320 	EXP 	fixation: autoDraw = False
+35.9320 	EXP 	text: autoDraw = False
+35.9320 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+35.9320 	EXP 	text: height = np.float64(0.05)
+35.9320 	EXP 	text: height = np.float64(0.05)
+35.9320 	EXP 	text: height = np.float64(0.05)
+35.9320 	EXP 	text: text = 'RED'
+35.9320 	EXP 	fixation: autoDraw = True
+36.0653 	EXP 	Device response: <KeyPress from None: t=35.90894069999922, value=b, duration=0.14832099992781878>
+36.4152 	INFO 	Keyboard events cleared
+36.4150 	EXP 	fixation: autoDraw = False
+36.4150 	EXP 	text: autoDraw = True
+36.9176 	DATA 	Keypress: r
+36.9322 	EXP 	Device response: <KeyPress from None: t=36.91628599993419, value=r, duration=None>
+36.9326 	EXP 	New trial (rep=9, index=1): <Trial 37 (1 in rep 9) data={'word': 'RED', 'colour': 'blue', 'stimulus_condition': 'I', 'correct_response': 'b', 'thisN': 37, 'thisTrialN': 1, 'thisRepN': 9}>
+36.9478 	EXP 	fixation: autoDraw = False
+36.9478 	EXP 	text: autoDraw = False
+36.9478 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+36.9478 	EXP 	text: text = 'RED'
+36.9478 	EXP 	fixation: autoDraw = True
+37.1317 	EXP 	Device response: <KeyPress from None: t=36.91628599993419, value=r, duration=0.20746250008232892>
+37.4475 	INFO 	Keyboard events cleared
+37.4473 	EXP 	fixation: autoDraw = False
+37.4473 	EXP 	text: autoDraw = True
+38.0801 	EXP 	Device response: <KeyPress from None: t=38.078297000029124, value=b, duration=None>
+38.0803 	EXP 	New trial (rep=9, index=2): <Trial 38 (2 in rep 9) data={'word': 'BLUE', 'colour': 'red', 'stimulus_condition': 'I', 'correct_response': 'r', 'thisN': 38, 'thisTrialN': 2, 'thisRepN': 9}>
+38.0841 	DATA 	Keypress: b
+38.0966 	EXP 	fixation: autoDraw = False
+38.0966 	EXP 	text: autoDraw = False
+38.0966 	EXP 	text: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+38.0966 	EXP 	text: height = np.float64(0.05)
+38.0966 	EXP 	text: height = np.float64(0.05)
+38.0966 	EXP 	text: height = np.float64(0.05)
+38.0966 	EXP 	text: text = 'BLUE'
+38.0966 	EXP 	fixation: autoDraw = True
+38.2470 	EXP 	Device response: <KeyPress from None: t=38.078297000029124, value=b, duration=0.16486899997107685>
+38.5798 	INFO 	Keyboard events cleared
+38.5796 	EXP 	fixation: autoDraw = False
+38.5796 	EXP 	text: autoDraw = True
+38.9126 	EXP 	Device response: <KeyPress from None: t=38.89934240002185, value=r, duration=None>
+38.9131 	EXP 	New trial (rep=9, index=3): <Trial 39 (3 in rep 9) data={'word': 'BLUE', 'colour': 'blue', 'stimulus_condition': 'C', 'correct_response': 'b', 'thisN': 39, 'thisTrialN': 3, 'thisRepN': 9}>
+38.9147 	DATA 	Keypress: r
+38.9288 	EXP 	fixation: autoDraw = False
+38.9288 	EXP 	text: autoDraw = False
+38.9288 	EXP 	text: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+38.9288 	EXP 	text: text = 'BLUE'
+38.9288 	EXP 	fixation: autoDraw = True
+39.0965 	EXP 	Device response: <KeyPress from None: t=38.89934240002185, value=r, duration=0.18929449992720038>
+39.4121 	INFO 	Keyboard events cleared
+39.4120 	EXP 	fixation: autoDraw = False
+39.4120 	EXP 	text: autoDraw = True
+39.8295 	EXP 	Device response: <KeyPress from None: t=39.82609719992615, value=b, duration=None>
+39.9424 	DATA 	Keypress: b
+39.9436 	EXP 	fixation: autoDraw = False
+39.9436 	EXP 	text: autoDraw = False
+39.9436 	EXP 	text_3: autoDraw = True
+39.9956 	EXP 	Device response: <KeyPress from None: t=39.82609719992615, value=b, duration=0.16400990006513894>
+40.8606 	EXP 	text_3: autoDraw = False
+40.8609 	EXP 	stroop task lab in psychology: status = STOPPED
+40.9019 	INFO 	saved data to 'C:\\Users\\aanya\\Downloads\\data\\200_stroop task lab in psychology_2025-08-25_16h27.46.470.csv'
+40.9041 	INFO 	saved data to C:\Users\aanya\Downloads\data\200_stroop task lab in psychology_2025-08-25_16h27.46.470.psydat
+41.3097 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+41.3955 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
